@@ -1269,7 +1269,7 @@ pub fn query(cfg: &Config, sql: Option<&str>, limit: usize) -> Result<Value> {
             "SQL parameters (?, :name) are not supported — inline the value",
         ));
     }
-    let columns: Vec<String> = stmt.column_names().iter().map(|s| s.to_string()).collect();
+    let columns: Vec<String> = stmt.column_names().map(|s| s.to_string()).collect();
     let n_cols = columns.len();
 
     let mut rows_out: Vec<Value> = Vec::new();

@@ -292,11 +292,7 @@ impl Fake {
             let mut stmt = conn
                 .prepare(&format!("SELECT * FROM {table} ORDER BY {order}"))
                 .unwrap();
-            let names: Vec<String> = stmt
-                .column_names()
-                .into_iter()
-                .map(str::to_string)
-                .collect();
+            let names: Vec<String> = stmt.column_names().map(str::to_string).collect();
             let mut rows = stmt.query([]).unwrap();
             while let Some(row) = rows.next().unwrap() {
                 for (i, name) in names.iter().enumerate() {
