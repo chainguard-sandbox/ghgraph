@@ -66,9 +66,9 @@ version = "0.3.103"
 criteria = "safe-to-deploy"
 
 [[exemptions.libsqlite3-sys]]
-version = "0.38.2"
+version = "0.39.1"
 criteria = "safe-to-deploy"
-notes = "0.38.1 -> 0.38.2 delta reviewed by hand: the cfg_select! -> local polyfill MSRV fix (rusqlite/rusqlite c922ca5) in build.rs; bundled SQLite amalgamation unchanged at 3.53.2, no new C."
+notes = "Moved from 0.38.2 for RUSTSEC-2026-0459 (bundled SQLite, CVE-2026-119375). The 0.38.2 -> 0.39.1 delta has not been reviewed."
 
 [[exemptions.memchr]]
 version = "2.8.3"
@@ -91,32 +91,28 @@ version = "0.1.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.rusqlite]]
-version = "0.40.2"
+version = "0.41.1"
 criteria = "safe-to-deploy"
-notes = "0.40.1 -> 0.40.2 delta reviewed by hand: the cfg_select! -> local polyfill MSRV fix (rusqlite/rusqlite c922ca5) in src; no behavioral or unsafe changes."
+notes = "Moved from 0.40.2 to reach libsqlite3-sys 0.39 for RUSTSEC-2026-0459. The 0.40.2 -> 0.41.1 delta has not been reviewed."
 
 [[exemptions.rustversion]]
 version = "1.0.23"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde]]
-version = "1.0.229"
+version = "1.0.230"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde_core]]
-version = "1.0.229"
+version = "1.0.230"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde_derive]]
-version = "1.0.229"
+version = "1.0.230"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde_json]]
-version = "1.0.151"
-criteria = "safe-to-deploy"
-
-[[exemptions.shlex]]
-version = "2.0.1"
+version = "1.0.149"
 criteria = "safe-to-deploy"
 
 [[exemptions.sqlite-wasm-rs]]

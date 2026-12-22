@@ -13,14 +13,14 @@ ghgraph v0.1.0
 │           ├── proc-macro2 v1.0.107 (*)
 │           ├── quote v1.0.47 (*)
 │           └── unicode-ident v1.0.24
-├── rusqlite v0.40.2
+├── rusqlite v0.41.1
 │   ├── bitflags v2.13.1
 │   ├── fallible-iterator v0.3.0
 │   ├── fallible-streaming-iterator v0.1.9
 │   ├── hashlink v0.12.1
 │   │   └── hashbrown v0.17.1
 │   │       └── foldhash v0.2.0
-│   ├── libsqlite3-sys v0.38.2
+│   ├── libsqlite3-sys v0.39.1
 │   ├── smallvec v1.15.2
 │   └── sqlite-wasm-rs v0.5.5
 │       ├── js-sys v0.3.103
@@ -50,16 +50,16 @@ ghgraph v0.1.0
 │       │           ├── quote v1.0.47 (*)
 │       │           └── syn v3.0.3 (*)
 │       └── wasm-bindgen v0.2.126 (*)
-├── serde v1.0.229
-│   ├── serde_core v1.0.229
-│   │   └── serde_derive v1.0.229 (proc-macro)
+├── serde v1.0.230
+│   ├── serde_core v1.0.230
+│   │   └── serde_derive v1.0.230 (proc-macro)
 │   │       ├── proc-macro2 v1.0.107 (*)
 │   │       ├── quote v1.0.47 (*)
 │   │       └── syn v3.0.3 (*)
-│   └── serde_derive v1.0.229 (proc-macro) (*)
-└── serde_json v1.0.151
+│   └── serde_derive v1.0.230 (proc-macro) (*)
+└── serde_json v1.0.157
     ├── itoa v1.0.18
     ├── memchr v2.8.3
-    ├── serde v1.0.229 (*)
-    ├── serde_core v1.0.229 (*)
+    ├── serde v1.0.230 (*)
+    ├── serde_core v1.0.230 (*)
     └── zmij v1.0.23
